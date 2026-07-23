@@ -5,4 +5,4 @@ __pycache__/
 *.rb
 .vscode
 CACHEDIR.TAG
-.venv/
+.venv/.metadata_never_index
