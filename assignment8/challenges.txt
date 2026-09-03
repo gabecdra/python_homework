@@ -1,0 +1,6 @@
+The main challenges I faced today were remembering the syntax for all the new methods and familiarizing myself with the workflow of webscraping.
+I spent so much time going back and forth from the website to my code since I was not used to the process at all, and remembering the specfic methods I have to use was super confusing. 
+Task 6 felt especially hard since there was so little information about XPATH on the lesson. I ended up using a different technique than what was displayed in the lesson and just copy and pasted
+the XPath from the elements page and used that instead. My code ended up being way more simple and concise. I had a bit of trouble making the big loop in task 3, but after I had all the element types
+and ids copied down it became a lot easier. After getting somwhat used to the methods and syntaxes it felt pretty simple. Overall, this was one of the harder assignments for me since I'm so unfamiliar 
+with the webscraping process and I had to learn as I went. I wish i got to see more demonstration before I started. 

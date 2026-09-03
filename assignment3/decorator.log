@@ -1,0 +1,18 @@
+function: say_hello
+positional parameters: none
+keyword parameters: none
+return: None
+----------------------------------------
+
+function: return_true
+positional parameters: [1, 2, 3, 'test']
+keyword parameters: none
+return: True
+----------------------------------------
+
+function: return_decorator
+positional parameters: none
+keyword parameters: {'name': 'Alice', 'age': 30, 'city': 'NYC'}
+return: <function logger_decorator at 0x102f77600>
+----------------------------------------
+
