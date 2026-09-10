@@ -1,0 +1,82 @@
+Which sections of wikipedia are restricted for crawling?
+
+- /w/ - The main MediaWiki directory
+- /api/ - API endpoints
+- /trap/ - Trap directory
+- /wiki/Special: - Special pages
+- /wiki/Spezial: - German special pages
+- /wiki/Spesial: - Norwegian special pages
+- /wiki/Special%3A - URL-encoded Special pages
+- /wiki/Spezial%3A - URL-encoded German special pages
+- /wiki/Spesial%3A - URL-encoded Norwegian special pages
+
+
+
+English restricted paths:
+- /wiki/Wikipedia:Articles_for_deletion/
+- /wiki/Wikipedia:Votes_for_deletion/
+- /wiki/Wikipedia:Pages_for_deletion/
+- /wiki/Wikipedia:Miscellany_for_deletion/
+- /wiki/Wikipedia:Miscellaneous_deletion/
+- /wiki/Wikipedia:Copyright_problems
+- /wiki/Wikipedia:Protected_titles/
+- /wiki/Wikipedia:WikiProject_Spam/
+- /wiki/MediaWiki:Spam-blacklist
+- /wiki/MediaWiki_talk:Spam-blacklist
+- /wiki/Wikipedia:Requests_for_arbitration/
+- /wiki/Wikipedia:Requests_for_comment/
+- /wiki/Wikipedia:Requests_for_adminship/
+- /wiki/Wikipedia:Changing_username
+- /wiki/Wikipedia:Administrators%27_noticeboard
+- /wiki/Wikipedia:Community_sanction_noticeboard
+- /wiki/Wikipedia:Bureaucrats%27_noticeboard
+- /wiki/Wikipedia:Sockpuppet_investigations
+- /wiki/Wikipedia:Neutral_point_of_view/Noticeboard
+- /wiki/Wikipedia:No_original_research/noticeboard
+- /wiki/Wikipedia:Fringe_theories/Noticeboard
+- /wiki/Wikipedia:Conflict_of_interest/Noticeboard
+- /wiki/Wikipedia:Long-term_abuse
+- /wiki/Wikipedia:Wikiquette_assistance
+- /wiki/Wikipedia:Abuse_reports
+- /wiki/Wikipedia:Reliable_sources/Noticeboard
+- /wiki/Wikipedia:Suspected_sock_puppets
+- ...
+- (Many more)
+
+
+Other restricted paths in primarily Arabic and German. 
+
+
+
+
+Are there specific rules for certain agents?
+
+YES
+
+USER AGENTS WITH COMPLETE BLOCK (Disallow: /):
+------------------------------------------------
+- MJ12bot (spams and ignores rate limits)
+- Mediapartners-Google* (advertising bots)
+- UbiCrawler
+- DOC
+- Zao
+- sitecheck.internetseer.com
+- Zealbot
+- MSIECrawler
+- SiteSnagger
+- WebStripper
+- WebCopier
+- Fetch
+- ...
+- (Many many more)
+
+USER AGENTS WITH SPECIFIC RULES (Wikipedia Work Bots):
+---------------------------------
+- IsraBot: No specific disallow 
+- Orthogaffe: No specific disallow 
+
+
+Why do websites use robot.txt? How does it promote ethical scraping?
+
+Websites use robot.txt to mainly limit access to sentitive information and reduce server load from excessive crawling.
+The usage of robot.txt promotes ethical hacking through insuring that scrapers will not cause deliberate harm to users or abuse access to sensitive company data. It allows for websites to be accessible for both human users and proper scrapers. 
